@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hey, I am Hunter
 
-<!--
-**hthomas222/hthomas222** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity Engineer & Technical Instructor** | 5+ years building containerized Linux infrastructure and taught python and Pentesting.
 
-Here are some ideas to get you started:
+**Credentials:** M.S. in IT Management · PenTest+ · Security+ · Linux+
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+* **[Fake_Inventory](https://github.com/hthomas222/Fake_Inventory)** — Automated PostgreSQL (`16-alpine`) and Python (`psycopg`) data pipeline orchestrated via Docker Compose and `Makefile` with externalized secret files.
+* **[WEBPACKAPT](https://github.com/hthomas222/WEBPACKAPT)** — Containerized application deployment and Kubernetes/Helm (`webpackapt-chart`) packaging workflow.
+* **[VIZ_DOCKER_TOOLKIT](https://github.com/hthomas222/VIZ_DOCKER_TOOLKIT)** — Docker visualization and container inspection toolkit for faster local and lab troubleshooting.
+
+## Core Stack
+
+* **Systems & Containers:** Linux, Docker, Docker Compose, Kubernetes, Helm, Bash, Makefiles
+* **Security & Ops:** Automated STIG compliance, CTFd/Moodle platforms, Python automation
