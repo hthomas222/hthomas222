@@ -1,6 +1,6 @@
 ## Hey, I am Hunter
 
-**Cybersecurity Engineer & Technical Instructor** | 5+ years building containerized Linux infrastructure and taught python and Pentesting.
+**Cybersecurity Engineer & Technical Instructor** | 5+ years building containerized Linux infrastructure and teaching python and Pentesting.
 
 **Credentials:** M.S. in IT Management · PenTest+ · Security+ · Linux+
 
